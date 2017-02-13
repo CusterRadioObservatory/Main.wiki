@@ -1,6 +1,4 @@
-#Custer Radio Observatory Wiki
-
-Welcome to the project hub for the Radio Observatory at the Custer Institute in Southold, NY. 
+Welcome to the project wiki for the Radio Observatory at the Custer Institute in Southold, NY. 
 
 ### Projects:
 
